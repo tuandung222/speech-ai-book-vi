@@ -13,9 +13,9 @@ create-missing = false
 [output.html]
 default-theme = "navy"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/tuandung222/S-AI"
+git-repository-url = "https://github.com/tuandung222/speech-ai-book-vi"
 git-repository-icon = "fa-github"
-edit-url-template = "https://github.com/tuandung222/S-AI/edit/main/{path}"
+edit-url-template = "https://github.com/tuandung222/speech-ai-book-vi/edit/main/{path}"
 mathjax-support = false
 no-section-label = false
 additional-css = ["theme/custom.css"]
